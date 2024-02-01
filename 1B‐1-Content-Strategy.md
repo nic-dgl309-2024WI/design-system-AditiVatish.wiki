@@ -1,8 +1,8 @@
 # Outback Nursery Site Redesign
 ## Business goals
-* •	Brand Building 
-* •	Online Presence
-* •	Driving visitors to an offline store
+*  Brand Building 
+*  Online Presence
+*  Driving visitors to an offline store
 
 ## Content outline
 
@@ -33,9 +33,66 @@ Charlie needs a way to engage with fellow gardening enthusiasts through forums o
 * Explore Our Garden: Available Trees at Our Nursery, Favorite or Best-Selling Trees of All Seasons
 "Embark on a virtual journey through our lush garden! Explore a diverse collection of trees at our nursery, each one waiting to find its home. Discover the beauty, elegance, and variety that nature has to offer. Start your exploration now and find the perfect addition to your green haven! Curious about the trees that steal the spotlight in every season? Dive into our collection of favorites and best-sellers! From spring blossoms to winter wonders, find the trees that stand out in every season. Let's celebrate the beauty of nature's top performers. Explore and find your seasonal companions!"
 
+* Want to listen more: Newsletter Signup
+"Encourage visitors to subscribe to a newsletter for regular updates, tips, and exclusive content."
+
 * Discover Our Story: Our Journey and Our Team (About Us)
 "Join us on a journey through time and growth! Learn about our roots, the milestones we've crossed, and the passion that drives us. Meet the faces behind the scenes – our dedicated team. Discover the story that shapes who we are. Ready to connect with the heart of our brand? Come explore our journey and meet the team!"
 
 * Reach Us - Let's Connect!
 "Have questions, ideas, or just want to say hello? We'd love to hear from you! Our team is here and ready to assist. Reach out and let's start a conversation. Your thoughts matter, and we're eager to connect with you. Use the contact form below or find our contact details to drop us a message. Looking forward to hearing from you soon!"
+
+## Content outline
+## Universal content
+* Header
+
+* Logo
+* Navigation Menu
+* Search Bar
+* Social Media Icons
+
+* Footer
+
+* Quick Links
+* Map/Location
+* Search Bar
+* Social Media Icons
+* Copyright Info
+
+"Home Page"
+* Hero Section
+> CTA: Let's Go Deep into Trees: Gardening Tips and Tutorial
+
+* Featured Content Section
+> CTA: Explore Our Garden: Available Trees at Our Nursery, Favorite or Best-Selling Trees of All Seasons
+
+* Newsletter Signup
+> CTA: Encourage visitors to subscribe to a newsletter for regular updates, tips, and exclusive content.
+
+* About Us Section
+> CTA: Discover Our Story: Our Journey and Our Team
+
+* Contact Us Section
+> CTA: Reach Us - Let's Connect!
+
+"Gardening Tips Page"
+> Blogs
+> Tutorials
+
+"Our Garden"
+> A comprehensive database of plants with detailed information about available trees and plants.
+
+"About Us"
+> Information about the website, its mission, and the team behind it.
+  Contact details for user inquiries.
+
+"Contact Us"
+> Contact Information
+> Business Hours
+> Customer Support Information
+> FAQ Section
+
+
+
+
 
