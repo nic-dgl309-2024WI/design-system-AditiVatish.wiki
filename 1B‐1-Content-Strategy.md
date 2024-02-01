@@ -63,28 +63,36 @@ Charlie needs a way to engage with fellow gardening enthusiasts through forums o
 * Hero Section
 > CTA: Let's Go Deep into Trees: Gardening Tips and Tutorial
 
+
 * Featured Content Section
 > CTA: Explore Our Garden: Available Trees at Our Nursery, Favorite or Best-Selling Trees of All Seasons
+
 
 * Newsletter Signup
 > CTA: Encourage visitors to subscribe to a newsletter for regular updates, tips, and exclusive content.
 
+
 * About Us Section
 > CTA: Discover Our Story: Our Journey and Our Team
 
+
 * Contact Us Section
 > CTA: Reach Us - Let's Connect!
+
 
 "Gardening Tips Page"
 > Blogs
 > Tutorials
 
+
 "Our Garden"
 > A comprehensive database of plants with detailed information about available trees and plants.
+
 
 "About Us"
 > Information about the website, its mission, and the team behind it.
   Contact details for user inquiries.
+
 
 "Contact Us"
 > Contact Information
