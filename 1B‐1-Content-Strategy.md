@@ -6,8 +6,6 @@
 
 ## Content outline
 
-## Universal content
-
 ## User personas
 ## Alice 
 Alice is a passionate gardening enthusiast who enjoys spending time outdoors cultivating various plants. She is knowledgeable about different types of soil, plant care, and gardening techniques. Alice is looking for a reliable source of information on advanced gardening tips, plant varieties, and sustainable practices. She wants a website that provides in-depth articles and resources to enhance her gardening skills.
