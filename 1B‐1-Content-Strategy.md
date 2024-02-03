@@ -13,7 +13,7 @@ Alice is a passionate gardening enthusiast who enjoys spending time outdoors cul
 ## Bob 
 Bob is a beginner in gardening, eager to learn and start his garden. He might have a small balcony or backyard space and is looking for guidance on getting started with basic gardening. Bob is interested in foundational gardening knowledge, including selecting the right plants for beginners, understanding soil basics, and simple gardening practices. He may also be looking for affordable gardening tools and supplies.
 
-## Charlie (Busy Urban Professional )
+## Charlie
 Charlie is a busy professional living in Comox who has a hectic schedule but enjoys having greenery at home. He may have limited time for gardening but still wants to maintain a pleasant and low-maintenance green space. Charlie is looking for quick tips on low-maintenance plants, indoor gardening ideas, and time-saving gardening techniques. He is also interested in purchasing ready-made garden kits or services that simplify the gardening process.
 
 ## Need statements
