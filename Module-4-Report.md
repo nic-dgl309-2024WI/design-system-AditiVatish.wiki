@@ -34,4 +34,4 @@
    my coding tasks with professionalism and dedication.
 
 ## Bonus Revisions
-
+   I revised my Design-system pages and wireframe for this section.
