@@ -16,12 +16,22 @@
    html css files so that i improve the speed and user experience.
 
 ## Reflection
-   The biggest mistake i made is to make desktop first which consumed my half the time to convert it into mobile first. Before this course i never did 
-   code professionally, not even thought about it but this course told us how to code professionally and usage of BEM, Utility classes. This part was 
-   also tough as sometimes i forgot to use them because those are alot. Mainly the headache was design-system, in starting it was easy but i the mid an 
-   near to end it became confusing for me still i tried to give my best. I like the demo website because the output was much more real as to design- 
-   system and we are open to use techniques over there. In the end this subject was a roller coastal for me still i enjoyed it and tried to do code  
-   professionally.
+   One of the significant learning experiences I encountered during this project was transitioning from a desktop-first approach to a mobile-first one. 
+   Initially, I underestimated the time and effort required to adapt the design for mobile devices, which resulted in a considerable portion of my time 
+   being spent on this task. Before this course, I had limited experience with professional coding practices. However, through this course, I gained 
+   valuable insights into coding professionally and learned about the effective use of methodologies such as BEM and utility classes.
+
+   Implementing BEM and utility classes presented its challenges, as it required consistent application throughout the project, which I occasionally 
+   overlooked. Despite the complexities involved, I made a concerted effort to adhere to these practices to ensure the maintainability and scalability of 
+   my codebase. One aspect that proved particularly challenging was the design system, especially as the project progressed. While initially manageable, 
+   it gradually became more intricate, requiring careful attention to detail and organization.
+
+   Despite the challenges, I found the development of the demo website to be rewarding. It provided an opportunity to apply various techniques and 
+   methodologies in a practical setting, resulting in a more realistic output. Throughout the project, I embraced the freedom to explore different 
+   approaches and techniques, ultimately enhancing my understanding and proficiency in coding.
+
+   In conclusion, while the journey through this subject was akin to a roller coaster ride, I thoroughly enjoyed the experience and strived to approach 
+   my coding tasks with professionalism and dedication.
 
 ## Bonus Revisions
 
